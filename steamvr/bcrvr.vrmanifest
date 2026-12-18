@@ -1,0 +1,17 @@
+{
+	"source": "bcrvr",
+	"applications": [
+		{
+			"app_key": "steam.app.21680",
+			"launch_type": "url",
+			"url": "steam://rungameid/21680",
+			"image_path": "https://shared.steamstatic.com/store_item_assets/steam/apps/21680/header.jpg",
+			"strings": {
+				"en_us": {
+					"name": "Bionic Commando Rearmed VR",
+					"description": "Bionic Commando Rearmed with the VR mod"
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,14 @@
+# build output
+/build/
+/dist/
+__pycache__/
+
+# files taken from the game (copyrighted) - never publish
+/research/bundle/
+/research/dis/
+/research/extracted/
+/research/reg_tables.json
+
+# local test output
+*.bmp
+*.log
