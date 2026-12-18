@@ -2,20 +2,11 @@
 
 An unofficial VR mod for **Bionic Commando Rearmed** (PC, Steam). Levels are rendered in
 stereo 3D with head tracking on top of the game's own camera, and the VR controllers work
-as an Xbox 360 pad. The HUD and 2D menus stay in place in front of you instead of moving
-with your head.
+as an Xbox 360 pad. Made entirely with Claude Code.
 
-## Features
+## Note
 
-- **Stereo 3D with head tracking** in levels, menus, the area map and the hacking minigame.
-  Your head movement is added to the game's camera; the game plays as usual.
-- **HUD panel**: health, weapon and boss bars are drawn on their own panel that stays in front of you.
-- **NPC speech bubbles** appear at the NPC's distance.
-- **Fades** darken the whole view.
-- **VR controllers as a gamepad** (Oculus/Meta Touch layout), with rumble. A real pad still works.
-- **2D menus** (character screen, yes/no prompts and others) are shown on a flat virtual screen.
-- **Higher resolutions** than your monitor offers (up to 5120x2880) appear in the game's Video
-  options. Each eye gets half the width, so higher is sharper.
+- I have not attempted 2-player coop. The mod uses the coop mode's split screen to render the 2 views so I don't think it will work. This is a single-player-only experience.
 
 ## Requirements
 
